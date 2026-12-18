@@ -1,0 +1,12 @@
+#include<stdio.h>
+int multiply(int a , int b)
+{
+    return a*b;
+}
+int main()
+{
+    int result;
+    result = multiply(5,4);
+    printf("product=%d\n",result);
+    return 0;
+}
